@@ -43,7 +43,7 @@ public class Admin {
                 TextBoxSaves.saveUsers(Infosys.users);
                 break;
                 case 4 : if (Main.toys.isEmpty())
-                { System.out.println("Список ишрущек пуст"); break;
+                { System.out.println("Список игрушек пуст"); break;
                 }
                     for (int i = 0; i < Main.toys.size(); i++) {
                         System.out.println(i + "-" + Main.toys.get(i));
