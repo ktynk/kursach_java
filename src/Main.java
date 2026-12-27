@@ -6,12 +6,10 @@ import java.util.Scanner;
 import java.util.InputMismatchException;
 
 public class Main {
-    File passwordFile = new File("passwords.key");
-    BufferedReader reader = new BufferedReader(new InputStreamReader(System.in));
+    //File passwordFile = new File("passwords.key");
+    //BufferedReader reader = new BufferedReader(new InputStreamReader(System.in));
     static ArrayList<Toy> toys = new ArrayList<>();
     static Scanner scanner = new Scanner(System.in);
-    String name = "";
-    String password = "";
 
     public static void main(String[] args) {
         TextBoxSaves.loadUsers(Infosys.users);
