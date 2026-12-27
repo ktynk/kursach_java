@@ -33,7 +33,6 @@ import java.util.Map;
                         String name = parts[0];
                         String hash = parts[1];
                         boolean isAdmin = Boolean.parseBoolean(parts[2]);
-                        // Используем ваш метод fromFile
                         users.put(name, User.fromFile(name, hash, isAdmin));
                     }
                 }
