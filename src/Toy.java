@@ -84,7 +84,12 @@ public class Toy {
         System.out.print("введите название: ");
         this.name_toy = scanner.nextLine();
         System.out.print("Введите цену: ");
-        this.price = Double.parseDouble(scanner.nextLine());
+        double p = Double.parseDouble(scanner.nextLine());
+        if (p < 0 || Double.isNaN(p) || Double.isInfinite(p)) 
+        {
+        throw new IllegalArgumentException("Цена не может быть отрицательной: " + p);
+        }
+        this.price = p;
         System.out.print("Введите производителя: ");
         this.proizvoditel = scanner.nextLine();
         System.out.print("Введите количество: ");
