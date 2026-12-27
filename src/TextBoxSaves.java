@@ -23,7 +23,7 @@ import java.util.Map;
 
         public static void loadUsers(Map<String, User> users) {
             File file = new File(USERSFILE);
-            if (!file.exists()) return; // Если файла нет, ничего не делаем
+            if (!file.exists()) return; 
 
             try (BufferedReader reader = new BufferedReader(new FileReader(USERSFILE))) {
                 String line;
