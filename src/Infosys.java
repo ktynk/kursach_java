@@ -9,7 +9,7 @@ public class Infosys {
     }
     public static  void menuprint(){
         System.out.println("    Добро пожаловать!");
-        System.out.println("Зарегестрируйтесь придумав имя и пароль(1) или войдите,если вы уже регистрировались(2)");
+        System.out.println("Зарегестрируйтесь придумав имя и пароль(1) или войдите,если вы уже регистрировались(2), (0) == выход с сохранением");
         System.out.println("введите 1 или 2");
     }
     public static void create()
